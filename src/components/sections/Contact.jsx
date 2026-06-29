@@ -16,13 +16,19 @@ const Contact = () => {
               <div className="w-10 h-10 md:w-12 md:h-12 rounded-full glass-panel flex items-center justify-center group-hover:border-primary transition-colors shrink-0">
                 <span className="material-symbols-outlined text-primary text-lg md:text-xl">mail</span>
               </div>
-              <span className="text-sm md:text-lg break-all">contact@abdelrahman.ai</span>
+              <span className="text-sm md:text-lg break-all">abduamer08@gmail.com</span>
             </div>
             <div className="flex items-center gap-4 md:gap-5 text-on-surface group">
               <div className="w-10 h-10 md:w-12 md:h-12 rounded-full glass-panel flex items-center justify-center group-hover:border-secondary transition-colors shrink-0">
-                <span className="material-symbols-outlined text-secondary text-lg md:text-xl">public</span>
+                <span className="material-symbols-outlined text-secondary text-lg md:text-xl">call</span>
               </div>
-              <span className="text-sm md:text-lg">Cairo, Egypt | Remote Worldwide</span>
+              <span className="text-sm md:text-lg">+20 100 981 5295</span>
+            </div>
+            <div className="flex items-center gap-4 md:gap-5 text-on-surface group">
+              <div className="w-10 h-10 md:w-12 md:h-12 rounded-full glass-panel flex items-center justify-center group-hover:border-primary transition-colors shrink-0">
+                <span className="material-symbols-outlined text-primary text-lg md:text-xl">public</span>
+              </div>
+              <span className="text-sm md:text-lg">Cairo, Egypt</span>
             </div>
           </div>
         </div>

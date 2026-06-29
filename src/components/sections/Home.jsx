@@ -55,13 +55,13 @@ const Home = () => {
             Resourceful and adaptable engineer with a robust background in artificial intelligence, programming, and business management. Extensive experience leading projects, training teams, and optimizing business and technical operations.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-3 md:gap-5 pt-4 md:pt-8 fade-up stagger-3">
-            <button className="w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 bg-white text-background font-bold rounded-xl hover:bg-on-surface transition-all shadow-xl hover:scale-105 active:scale-95 text-sm md:text-base">
-              Explore Research
-            </button>
-            <button className="w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 bg-surface-container-low text-white font-bold rounded-xl border border-white/10 hover:bg-white/5 transition-all hover:scale-105 active:scale-95 group flex justify-center items-center gap-2 text-sm md:text-base">
-              <span>View Architectures</span>
+            <a href="#experience" className="w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 bg-white text-background font-bold rounded-xl hover:bg-on-surface transition-all shadow-xl hover:scale-105 active:scale-95 text-sm md:text-base inline-block">
+              Explore Experience
+            </a>
+            <a href="#skills" className="w-full sm:w-auto px-8 md:px-10 py-3.5 md:py-4 bg-surface-container-low text-white font-bold rounded-xl border border-white/10 hover:bg-white/5 transition-all hover:scale-105 active:scale-95 group flex justify-center items-center gap-2 text-sm md:text-base inline-flex">
+              <span>View Skills</span>
               <span className="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-            </button>
+            </a>
           </div>
         </div>
       </div>
